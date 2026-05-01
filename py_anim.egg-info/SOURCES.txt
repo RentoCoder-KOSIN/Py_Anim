@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+py_anim/__init__.py
+py_anim/anim_player.py
+py_anim/anim_set.py
+py_anim.egg-info/PKG-INFO
+py_anim.egg-info/SOURCES.txt
+py_anim.egg-info/dependency_links.txt
+py_anim.egg-info/requires.txt
+py_anim.egg-info/top_level.txt

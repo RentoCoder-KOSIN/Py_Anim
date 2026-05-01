@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "py_anim"
+version = "1.0.0"
+description = "pygame 向けスプライトアニメーションライブラリ"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+    { name = "RentoCoder-KOSIN", email = "konosiniti@gmail.com" }
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Games/Entertainment",
+]
+dependencies = [
+    "pygame>=2.0.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["py_anim*"]
