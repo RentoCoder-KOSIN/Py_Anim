@@ -9,7 +9,7 @@ description = "pygame 向けスプライトアニメーションライブラリ"
 readme = "README.md"
 requires-python = ">=3.9"
 authors = [
-    { name = "RentoCoder-KOSIN", email = "konosiniti@gmail.com" }
+    { name = "RentoCoder-KOSIN" }
 ]
 classifiers = [
     "Programming Language :: Python :: 3",
